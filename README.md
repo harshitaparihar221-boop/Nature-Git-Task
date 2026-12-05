@@ -12,6 +12,7 @@ Nature Contact Form is a simple and responsive contact form website designed usi
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
+- Bootstrap
 
 ## 📂 Project Structure
 
@@ -19,7 +20,7 @@ Nature Contact Form is a simple and responsive contact form website designed usi
 Nature-Contact-Form/
 │
 ├── index.html
-├── style.css
+├── nature.png
 └── README.md
 
 
